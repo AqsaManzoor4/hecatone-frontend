@@ -1,0 +1,434 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+}
+
+/* Body & Container */
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #f0f4f8;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 720px;
+  margin: auto;
+  background: rgba(255 255 255 / 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  box-shadow: 0 12px 24px rgb(0 0 0 / 0.2);
+  padding: 30px 40px;
+  border: 1px solid rgba(255 255 255 / 0.25);
+}
+
+/* Navbar */
+nav.navbar {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 40px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+nav.navbar a {
+  color: #e0e7ff;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+nav.navbar a::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: -100%;
+  background: linear-gradient(90deg, transparent, #a78bfa, transparent);
+  transition: left 0.4s ease;
+  border-radius: 8px;
+  z-index: 0;
+}
+
+nav.navbar a:hover {
+  color: #fff;
+  background-color: rgba(167, 139, 250, 0.25);
+  z-index: 1;
+}
+
+nav.navbar a:hover::before {
+  left: 0;
+}
+
+/* Headings */
+h1, h2 {
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #ede9fe;
+  text-shadow: 0 0 8px rgba(167, 139, 250, 0.7);
+}
+
+/* Buttons */
+.btn, .btn-edit, .btn-delete {
+  cursor: pointer;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.btn {
+  background: #8b5cf6;
+  color: white;
+  box-shadow: 0 6px 15px rgba(139, 92, 246, 0.5);
+}
+
+.btn:hover {
+  background: #7c3aed;
+  box-shadow: 0 8px 25px rgba(124, 58, 237, 0.7);
+}
+
+.btn-edit {
+  background: #22c55e;
+  color: white;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.5);
+  margin-right: 12px;
+}
+
+.btn-edit:hover {
+  background: #16a34a;
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.7);
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.5);
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+  box-shadow: 0 6px 18px rgba(185, 28, 28, 0.7);
+}
+
+/* Forms */
+form.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1.1rem;
+  background: rgba(255 255 255 / 0.15);
+  color: #ede9fe;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.15);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder {
+  color: #c4b5fd;
+  font-weight: 500;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+  outline: none;
+  background: rgba(255 255 255 / 0.3);
+  box-shadow: 0 0 10px #a78bfa;
+}
+
+/* Profile list */
+.profile-list {
+  list-style: none;
+  margin-top: 30px;
+  padding-left: 0;
+}
+
+.profile-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255 255 255 / 0.1);
+  padding: 18px 25px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  color: #ede9fe;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Action buttons container */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .container {
+    padding: 20px 25px;
+  }
+
+  nav.navbar {
+    gap: 20px;
+    font-size: 1rem;
+  }
+}
+
+/* Container style - centered, responsive */
+.container {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background: rgba(255, 255, 255, 0.85); /* white with transparency */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  backdrop-filter: blur(10px); /* nice frosted glass effect */
+}
+
+/* Form inputs */
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1.8px solid #0077cc;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #004a99;
+  box-shadow: 0 0 8px rgba(0, 77, 153, 0.5);
+}
+
+/* Circle image preview */
+img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #0077cc;
+  box-shadow: 0 0 15px rgba(0, 119, 204, 0.6);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 119, 204, 0.9);
+}
+
+/* Default empty circle */
+.no-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: rgba(0, 119, 204, 0.15);
+  margin: 0 auto 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0077cc;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 0 10px rgba(0, 119, 204, 0.3);
+}
+
+/* Buttons style */
+.btn {
+  background-color: #0077cc;
+  color: white;
+  font-size: 18px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 5px 12px rgba(0, 119, 204, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 15px;
+  display: block;
+}
+
+.btn:hover {
+  background-color: #005fa3;
+  box-shadow: 0 8px 20px rgba(0, 95, 163, 0.6);
+}
+
+/* Buttons container to center buttons horizontally (for home and add profile links) */
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+/* Link buttons styling */
+.link-btn {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 119, 204, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.link-btn:hover {
+  background-color: #005fa3;
+  box-shadow: 0 6px 15px rgba(0, 95, 163, 0.6);
+}
+
+/* Responsive for small devices */
+@media (max-width: 520px) {
+  .container {
+    margin: 20px 10px;
+    padding: 20px 15px;
+  }
+  form input,
+  form select,
+  form textarea {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+  .btn {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+  .link-btn {
+    font-size: 14px;
+    padding: 8px 18px;
+  }
+}
+
+form input,
+form select,
+form textarea {
+  background-color: transparent;  /* transparent */
+  color: black;                   /* text black */
+  border: 1.8px solid #0077cc;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+form input::placeholder,
+form textarea::placeholder,
+form select option {
+  color: #555; /* thoda grey placeholder text */
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #004a99;
+  box-shadow: 0 0 8px rgba(0, 77, 153, 0.5);
+  background-color: transparent;
+  color: black;
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23d5ab, #23a6d5);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.container {
+  background: rgba(255, 255, 255, 0.25);  /* zyada transparent */
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 25px;
+  max-width: 480px;
+  margin: 40px auto;
+}
+
+
+input, textarea, select {
+  color: black !important;
+  background-color: white; /* agar chaho to background bhi set kar sakte ho */
+}
+
+/* Agar placeholder text bhi black chahiye */
+::placeholder {
+  color: #666; /* ya koi dark gray */
+}
+
+/* Agar button bhi center karna hai */
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  background: rgba(255, 255, 255, 0.8); /* transparent white */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Button styling */
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  display: block;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+
+
